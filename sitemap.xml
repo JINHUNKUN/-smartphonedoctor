@@ -1,48 +1,58 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://jinhunkun.github.io/-smartphonedoctor/</loc>
-    <lastmod>2026-07-06</lastmod>
+    <loc>https://smartphonedoctor-naha.com/</loc>
+    <lastmod>2026-11-30</lastmod>
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://jinhunkun.github.io/-smartphonedoctor/blog/iphone14-battery-naha.html</loc>
-    <lastmod>2026-06-29</lastmod>
+    <loc>https://smartphonedoctor-naha.com/blog/android-battery-naha.html</loc>
+    <lastmod>2026-11-30</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://jinhunkun.github.io/-smartphonedoctor/blog/iphone-screen-naha.html</loc>
-    <lastmod>2026-06-29</lastmod>
+    <loc>https://smartphonedoctor-naha.com/blog/iphone-screen-naha.html</loc>
+    <lastmod>2026-11-30</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://jinhunkun.github.io/-smartphonedoctor/blog/android-battery-naha.html</loc>
-    <lastmod>2026-06-29</lastmod>
+    <loc>https://smartphonedoctor-naha.com/blog/iphone13-battery-naha.html</loc>
+    <lastmod>2026-11-30</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://jinhunkun.github.io/-smartphonedoctor/blog/kakuyasu-sim-naha.html</loc>
-    <lastmod>2026-06-29</lastmod>
+    <loc>https://smartphonedoctor-naha.com/blog/iphone14-battery-naha.html</loc>
+    <lastmod>2026-11-30</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://jinhunkun.github.io/-smartphonedoctor/blog/iphone13-battery-naha.html</loc>
-    <lastmod>2026-06-29</lastmod>
+    <loc>https://smartphonedoctor-naha.com/blog/iphone15-battery-naha.html</loc>
+    <lastmod>2026-11-30</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://jinhunkun.github.io/-smartphonedoctor/blog/iphone15-battery-naha.html</loc>
-    <lastmod>2026-07-03</lastmod>
+    <loc>https://smartphonedoctor-naha.com/blog/kakuyasu-sim-naha.html</loc>
+    <lastmod>2026-11-30</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://jinhunkun.github.io/-smartphonedoctor/blog/toyomishi-smartphone-repair.html</loc>
-    <lastmod>2026-07-06</lastmod>
+    <loc>https://smartphonedoctor-naha.com/blog/kishuhenkou-setup-naha.html</loc>
+    <lastmod>2026-11-30</lastmod>
     <priority>0.8</priority>
   </url>
-　<url>
-    <loc>https://jinhunkun.github.io/-smartphonedoctor/blog/kishuhenkou-sim-naha.html</loc>
-    <lastmod>2026-07-25</lastmod>
+  <url>
+    <loc>https://smartphonedoctor-naha.com/blog/kishuhenkou-sim-naha.html</loc>
+    <lastmod>2026-11-30</lastmod>
     <priority>0.8</priority>
   </url>
-  </urlset>
+  <url>
+    <loc>https://smartphonedoctor-naha.com/blog/sumaho-sousa-kyoshitsu-naha.html</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://smartphonedoctor-naha.com/blog/toyomishi-smartphone-repair.html</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.8</priority>
+  </url>
+</urlset>
