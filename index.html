@@ -819,8 +819,9 @@ footer strong { color: white; }
     <a href="#">プライバシーポリシー</a>
     <a href="#">特定商取引法に基づく表記</a>
     <a href="#" onclick="showPage('repair',document.querySelectorAll('.page-nav button')[1]);return false;">修理サービス</a>
-    <a href="#" onclick="showPage('sim',document.querySelectorAll('.page-nav button')[2]);return false;">格安SIM</a>
-    <a href="#" onclick="showPage('faq',document.querySelectorAll('.page-nav button')[4]);return false;">よくある質問</a>
+    <a href="sim.html">格安SIM</a>
+    <a href="price.html">料金表</a>
+    <a href="faq.html">よくある質問</a>
     <a href="sitemap.html">サイトマップ</a>
   </div>
   <p style="margin-top:14px;">© 2024 スマホドクター那覇繁多川店 All rights reserved.</p>
@@ -1000,12 +1001,21 @@ function toggleFaq(btn) {
 }
 
 function showPage(id, btn) {
+  const PAGE_URL = { sim: 'sim.html', price: 'price.html', faq: 'faq.html' };
+  if (PAGE_URL[id]) { window.location.href = PAGE_URL[id]; return; }
   document.querySelectorAll('.page').forEach(p => p.classList.remove('active'));
   document.querySelectorAll('.page-nav button').forEach(b => b.classList.remove('active'));
   document.getElementById('page-' + id).classList.add('active');
   btn.classList.add('active');
   window.scrollTo({ top: 0, behavior: 'smooth' });
 }
+
+// Deep links from standalone pages (index.html#repair / #access)
+(function(){
+  const m = { repair: 1, access: 5 };
+  const h = location.hash.replace('#','');
+  if (m[h]) showPage(h, document.querySelectorAll('.page-nav button')[m[h]]);
+})();
 
 // Schema.org JSON-LD
 const schema = {
